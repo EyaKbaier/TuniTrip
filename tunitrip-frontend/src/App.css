@@ -1,0 +1,99 @@
+.App {
+  text-align: left; /* Changé de center à left */
+}
+
+/* Styles pour les cartes de catégories */
+.hover-shadow {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-shadow:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+/* Styles responsifs supplémentaires */
+@media (max-width: 768px) {
+  .hero-section h1 {
+    font-size: 2.5rem !important;
+  }
+  
+  .hero-section h2 {
+    font-size: 2rem !important;
+  }
+  
+  .section-title {
+    font-size: 2rem !important;
+  }
+  
+  .adventure-section h2 {
+    font-size: 2rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-section h1 {
+    font-size: 2rem !important;
+  }
+  
+  .hero-section h2 {
+    font-size: 1.5rem !important;
+  }
+  
+  .explore-btn,
+  .cta-button {
+    padding: 12px 30px !important;
+    font-size: 1rem !important;
+  }
+}
+/* Styles pour la page About */
+.hover-lift {
+  transition: all 0.3s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1) !important;
+}
+
+.nav-pills .nav-link {
+  color: #198754;
+  border: 1px solid #198754;
+  margin: 0 5px;
+  border-radius: 25px;
+}
+
+.nav-pills .nav-link.active {
+  background-color: #198754;
+  color: white;
+  border-color: #198754;
+}
+
+.tab-content {
+  min-height: 200px;
+}
+
+/* Animation pour les statistiques */
+.display-4 {
+  font-size: 3rem;
+}
+
+@media (max-width: 768px) {
+  .display-4 {
+    font-size: 2.5rem;
+  }
+  
+  .nav-pills .nav-link {
+    margin: 5px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Style pour les cartes de service */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
